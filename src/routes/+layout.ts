@@ -1,4 +1,4 @@
-import type { FullPageData } from "$lib/pagedata";
+import type { FullPageData } from "#common/pagedata";
 
 export const prerender = true;
 export const ssr = true;

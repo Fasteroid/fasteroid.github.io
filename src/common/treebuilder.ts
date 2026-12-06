@@ -56,6 +56,6 @@ async function buildPageTree(node: TreeNode = new TreeNode("","")){
 let start = performance.now()
 export const pagetree = await buildPageTree( new TreeNode("/routes","") );
 const output = JSON.stringify(pagetree,undefined,4)
-fs.writeFileSync("./src/lib/pagetree.json", output)
+fs.writeFileSync("./src/common/pagetree.json", output)
 
 console.log(`  treebuilder.ts: Created pagetree.json in ${Math.floor(performance.now() - start)} ms`)

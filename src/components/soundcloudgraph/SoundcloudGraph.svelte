@@ -7,8 +7,8 @@
 
 <script lang="ts">
     import { browser }                     from "$app/environment";
-    import type { SoundcloudGraphDataset } from "$lib/soundcloud/types_native";
-    import { loadDynamicJSON } from "$lib/utils";
+    import type { SoundcloudGraphDataset } from "#common/soundcloud/types_native";
+    import { loadDynamicJSON } from "#common/utils";
 
     if( browser ) {
 

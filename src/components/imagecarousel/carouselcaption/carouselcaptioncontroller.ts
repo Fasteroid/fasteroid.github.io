@@ -1,5 +1,5 @@
-import { assertExists, assertQueryExists } from "$lib/uniqueid";
-import type { PrefixedIntStr } from "$lib/uniqueid";
+import { assertExists, assertQueryExists } from "#common/uniqueid";
+import type { PrefixedIntStr } from "#common/uniqueid";
 import type { CarouselImageData } from "../carousel-common";
 
 export class CarouselCaptionController {

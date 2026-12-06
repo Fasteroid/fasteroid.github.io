@@ -1,6 +1,6 @@
 <script lang="ts">
   import { base } from '$app/paths';
-    import type { PrefixedIntStr } from '$lib/uniqueid';
+    import type { PrefixedIntStr } from '#common/uniqueid';
     import type { CarouselImageData } from '../carousel-common';
     export let id:   PrefixedIntStr;
     export let data: CarouselImageData

@@ -1,19 +1,19 @@
 
 
-import type { SoundcloudEdgeData, SoundcloudGraphDataset, SoundcloudNodeData } from "$lib/soundcloud/types_native";
+import type { SoundcloudEdgeData, SoundcloudGraphDataset, SoundcloudNodeData } from "#common/soundcloud/types_native";
 import { base } from "$app/paths";
 import { addHyperlinks } from "./url-adder";
 import { getEnhancedBio, trimBioText } from "./bio-enhancements";
 
 import "./widget-types"; // cursed hack by Claude
 import { GraphEdge2, GraphManager2, GraphNode2 } from "../graph/GraphManager2";
-import { chooseRandomly, clamp, Color, lerp, makeHarmonicOscillator, nextMicrotask } from "$lib/utils";
+import { chooseRandomly, clamp, Color, lerp, makeHarmonicOscillator, nextMicrotask } from "#common/utils";
 import { getPalette } from "colorthief";
 import { LIKES_SIZE_MUL, FAVORITES_SIZE_MUL, RELICS_SIZE_MUL } from "./constants";
 import * as d3 from "d3";
 import type { Panzoom } from "@fasteroid/panzoom-revamped";
 import type { PanzoomTransform } from "@fasteroid/panzoom-revamped/transform";
-import { WebGLUtils } from "$lib/webgl/utils";
+import { WebGLUtils } from "#common/webgl/utils";
 
 import EDGE_FRAG_SHADER from './edges.frag.glsl?raw';
 import EDGE_VERT_SHADER from './edges.vert.glsl?raw';

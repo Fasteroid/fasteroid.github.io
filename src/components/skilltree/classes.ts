@@ -1,11 +1,11 @@
-import { clamp, Color, Derivative, RollingAverage } from '$lib/utils';
+import { clamp, Color, Derivative, RollingAverage } from '#common/utils';
 import * as d3 from 'd3';
 import { GraphEdge2, GraphManager2, GraphNode2 } from '../graph/GraphManager2';
 import type { SkillTreeDataSet, SkillTreeDynamicNodeData, SkillTreeEdgeData, SkillTreeNodeData, SkillTreeStaticNodeData } from "./interfaces";
 
 import EDGE_FRAG_SHADER from './edges.frag.glsl?raw';
 import EDGE_VERT_SHADER from './edges.vert.glsl?raw';
-import { WebGLUtils } from '$lib/webgl/utils';
+import { WebGLUtils } from '#common/webgl/utils';
 import { dev } from '$app/environment';
 
 const NODE_PADDING   = 1;

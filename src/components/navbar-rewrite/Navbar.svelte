@@ -1,11 +1,11 @@
 <script lang="ts">
-    import { page } from '$app/stores';
+    import { page } from '$app/state';
     import { base } from "$app/paths";
-    import { pagetree } from '$lib/pagetree';
-    import pagelinks from '$lib/json/pagelinks.json'
-    import { TreeNode } from '$lib/treelib';
+    import { pagetree } from '#common/pagetree';
+    import pagelinks from '#common/json/pagelinks.json'
+    import { TreeNode } from '#common/treelib';
         
-    $: currentPage = $page.url.pathname;
+    let currentPage = page.url.pathname;
 
     // this second arg might look stupid, but it's required for reactivity
     function isActive(page: string, currentPage: string): boolean {

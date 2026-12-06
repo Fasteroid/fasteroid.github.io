@@ -1,6 +1,6 @@
 import { getPopularTracks } from './api';
 import { getMyFollowings } from './getFollowed';
-import type { ScuffedCloudAPI } from '../../../lib/soundcloud/types_external';
+import type { ScuffedCloudAPI } from '../../../common/soundcloud/types_external';
 
 export type PopularFollowingTracksIndex = {[user_id: string]: Omit<ScuffedCloudAPI.Track, 'user'>[]}
 

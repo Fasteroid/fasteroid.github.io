@@ -1,4 +1,7 @@
+import adapter from '@sveltejs/adapter-static';
 import { sveltekit } from '@sveltejs/kit/vite';
+
+import preprocess from 'svelte-preprocess';
 import { defineConfig } from 'vite';
 
 export default defineConfig({
@@ -14,15 +17,48 @@ export default defineConfig({
 	css: {
 		preprocessorOptions: {
 			sass: {
-				silenceDeprecations: ['import', 'slash-div', 'global-builtin'], // list of warnings to hide
 				quietDeps: true,
 			},
 			scss: {
-				silenceDeprecations: ['import', 'slash-div', 'global-builtin'],
 				quietDeps: true,
 			},
 		},
 		
 	},
-	plugins: [sveltekit()]
+	plugins: [
+		sveltekit({
+			preprocess: [
+				/* doublespace.js */ {
+					markup({content, filename}) {
+						if( filename?.match(/\/routes\/.*?\+.*?\.svelte/) && content.match(/<section>/) ){
+							content = content.replaceAll('.  ','.&nbsp; ');
+							content = content.replaceAll('!  ','!&nbsp; ');
+							content = content.replaceAll('?  ','?&nbsp; ');
+							content = content.replaceAll('—','<span class="emdash">—</span>');
+							return { code: content }
+						}
+					}
+				},
+			
+				/* svelte-preprocess */
+				preprocess({
+					scss: {
+						includePaths: ["src/globalstyle"],
+					}
+				})
+			],
+			compilerOptions : {
+			
+			},
+			adapter: adapter({
+				pages:  'build',
+				assets: 'build',
+				precompress: false,
+				strict: true
+			}),
+		})
+	],
+	resolve: {
+		tsconfigPaths: true
+	}
 });

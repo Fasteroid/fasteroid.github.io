@@ -3,7 +3,7 @@
 // WARNING: LEGACY (ish) CODE
 // MAY BE CRINGE
 
-import { replaceOutsideHTMLTags, shortCircuitReplace } from "$lib/utils";
+import { replaceOutsideHTMLTags, shortCircuitReplace } from "#common/utils";
 
 // WARNING: CURSED REGEX
 

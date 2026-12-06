@@ -3,7 +3,7 @@
     
     import { browser } from '$app/environment';
 
-    import { UniqueIDs, assertExists, assertQueryExists } from '$lib/uniqueid';
+    import { UniqueIDs, assertExists, assertQueryExists } from '#common/uniqueid';
     import type { CarouselImagePicker, CarouselImageData, AutoscrollProperties } from './carousel-common';
 
     import CarouselCaption from './carouselcaption/CarouselCaption.svelte';

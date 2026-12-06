@@ -1,5 +1,5 @@
 import { load as loadParent } from "../+page";
-import { defineData } from "$lib/pagedata"
+import { defineData } from "#common/pagedata"
 
 export const load = defineData( loadParent, {
 	title: "VR Holo Designer",

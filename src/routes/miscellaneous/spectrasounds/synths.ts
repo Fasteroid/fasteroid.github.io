@@ -1,4 +1,4 @@
-import type { Element } from "$lib/atomicspectra/types/native";
+import type { Element } from "#common/atomicspectra/types/native";
 import { logColor, quickNMtoHex } from "./debugging";
 
 // https://www.desmos.com/calculator/oideopwllh

@@ -4,11 +4,11 @@
 
 <script lang="ts">
 
-    import { page } from "$app/stores";
+    import { page } from "$app/state";
     import { base } from "$app/paths";
-    import { pagetree } from "$lib/pagetree";
+    import { pagetree } from "#common/pagetree";
     import BackgroundTitle from "../titlebar/BackgroundTitle.svelte";
-    import type { FullPageData } from "$lib/pagedata";
+    import type { FullPageData } from "#common/pagedata";
   import ProjectShelf from "../project-shelf/ProjectShelf.svelte";
 
     /** The directory to look for projects in */

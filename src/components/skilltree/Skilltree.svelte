@@ -8,7 +8,7 @@
 <script lang="ts">
     import { browser } from "$app/environment";
     import type { SkillTreeDataSet } from "./interfaces";
-    import nodeDataset from "$lib/json/graph_skilltree.json"
+    import nodeDataset from "#common/json/graph_skilltree.json"
 
     if( browser ) {
 

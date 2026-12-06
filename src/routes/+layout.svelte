@@ -1,9 +1,7 @@
 <script lang="ts">
     import Navbar from "../components/navbar-rewrite/Navbar.svelte";
-    import { page } from "$app/stores";
-    import type { FullPageData } from "$lib/pagedata";
-
-    $: pageData = $page.data as FullPageData; // needed for type safety
+    import { page } from "$app/state";
+    import type { FullPageData } from "#common/pagedata";
 </script>
 
 <svelte:head>
@@ -11,7 +9,7 @@
         @forward "src/globalstyle/global.scss";
     </style>
     <title>
-        {pageData.titlePath.join(" | ")}
+        {page.data.titlePath.join(" | ")}
     </title>
 </svelte:head>
 

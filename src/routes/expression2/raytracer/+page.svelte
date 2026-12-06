@@ -4,11 +4,11 @@
     import ImageCarousel from "../../../components/imagecarousel/ImageCarousel.svelte";
     import BackgroundTitle from "../../../components/titlebar/BackgroundTitle.svelte";
 
-    import renders from "$lib/json/renders.json"
+    import renders from "#common/json/renders.json"
     import type { CarouselImageData, CarouselImagePicker } from "../../../components/imagecarousel/carousel-common";
 
     // don't remove this or Unique IDs won't synchronize during the build stage:
-    import { UniqueIDs } from "$lib/uniqueid";
+    import { UniqueIDs } from "#common/uniqueid";
     UniqueIDs.start()
 
     function getPicker(modulus: number, offset: number): CarouselImagePicker {
