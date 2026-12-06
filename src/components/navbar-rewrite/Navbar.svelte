@@ -1,11 +1,16 @@
 <script lang="ts">
-    import { page } from '$app/stores';
-    import { base } from "$app/paths";
-    import { pagetree } from '$lib/pagetree';
-    import pagelinks from '$lib/json/pagelinks.json'
-    import { TreeNode } from '$lib/treelib';
+    import { page } from '$app/state';
+    import { base } from "#common/migration"; 
+    import pagelinks from '#common/json/pagelinks.json'
+    import routes from '#common/json/pagetree.json'
+    import { TreeNode } from '#common/treelib';
         
-    $: currentPage = $page.url.pathname;
+    let currentPage = `${base}${page.url.pathname}`;
+
+    TreeNode.setWebBase(base);
+    const pagetree = TreeNode.fromJSON(routes);
+
+    console.log(base)
 
     // this second arg might look stupid, but it's required for reactivity
     function isActive(page: string, currentPage: string): boolean {

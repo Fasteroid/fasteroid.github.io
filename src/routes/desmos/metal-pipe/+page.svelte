@@ -1,6 +1,6 @@
 <script lang="ts">
-    import { browser } from '$app/environment';
-    import { base } from "$app/paths";
+    import { browser } from '$app/env';
+    import { base } from "#common/migration"; 
     if( browser ){
         setTimeout(() => {
             let clickbait = document.getElementById("clickbait_arrow")!;

@@ -1,6 +1,6 @@
 import type { SimulationLinkDatum, SimulationNodeDatum } from "d3";
 import type { GraphDataset, GraphEdgeData, GraphNodeData } from "./interfaces";
-import { clamp, Map2D, RollingAverage } from "$lib/utils";
+import { clamp, Map2D, RollingAverage } from "#common/utils";
 import { Panzoom } from "@fasteroid/panzoom-revamped";
 import * as d3 from "d3";
 

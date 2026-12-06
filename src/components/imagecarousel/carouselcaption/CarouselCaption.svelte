@@ -1,5 +1,5 @@
 <script lang="ts">
-    import type { PrefixedIntStr } from '$lib/uniqueid';
+    import type { PrefixedIntStr } from '#common/uniqueid';
     import type { CarouselImageData } from '../carousel-common';
     export let id: PrefixedIntStr;
     export let first: CarouselImageData | undefined = undefined;

@@ -6,9 +6,9 @@
 </svelte:head>
 
 <script lang="ts">
-    import { browser }                     from "$app/environment";
-    import type { SoundcloudGraphDataset } from "$lib/soundcloud/types_native";
-    import { loadDynamicJSON } from "$lib/utils";
+    import { browser }                     from "$app/env";
+    import type { SoundcloudGraphDataset } from "#common/soundcloud/types_native";
+    import { loadDynamicJSON } from "#common/utils";
 
     if( browser ) {
 
@@ -67,7 +67,7 @@
             src=""
             title="embed"
             hidden
-        >
+        ></iframe>
 
         <!-- <div style="display: flex; align-items: center; justify-content: center; pointer-events: none; position: absolute;">x</div> -->
 

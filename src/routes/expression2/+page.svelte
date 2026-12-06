@@ -1,5 +1,5 @@
 <script>
-  import { base } from "$app/paths";
+  import { base } from "#common/migration"; 
     import ProjectCollection from "../../components/project-directory/ProjectDirectory.svelte";
 </script>
 

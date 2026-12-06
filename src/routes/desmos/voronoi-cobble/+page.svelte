@@ -1,5 +1,5 @@
 <script lang="ts">
-    import { base } from "$app/paths";
+    import { base } from "#common/migration"; 
     const nature_pics = [
         ["basalt", "Basalt columns at Giant's Causeway"],
         ["bubbles", "The inside of your 5-year-old's glass of milk"],

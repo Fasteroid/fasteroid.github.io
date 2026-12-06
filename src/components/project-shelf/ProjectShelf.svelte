@@ -3,7 +3,7 @@
 -->
 
 <script lang="ts">
-    import { pagetree } from "$lib/pagetree";
+    import { pagetree } from "#common/pagetree";
 
     /** Directory to look for projects in */
     export let directory: string;

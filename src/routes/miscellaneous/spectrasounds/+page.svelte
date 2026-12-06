@@ -1,13 +1,13 @@
 <script lang="ts">
     
-    import { browser } from '$app/environment';
-    import { base } from "$app/paths";
-    import { assertExists, UniqueIDs } from "$lib/uniqueid";
+    import { browser } from '$app/env';
+    import { base } from "#common/migration"; 
+    import { assertExists, UniqueIDs } from "#common/uniqueid";
     import { load, MAX_AUDIBLE_FQ } from './synths';
 
-    import i_ptable from '$lib/atomicspectra/elements.json'
-    import type { PTable } from '$lib/atomicspectra/types/native';
-    import { WebGLUtils } from '$lib/webgl/utils';
+    import i_ptable from '#common/atomicspectra/elements.json'
+    import type { PTable } from '#common/atomicspectra/types/native';
+    import { WebGLUtils } from '#common/webgl/utils';
 
     import testFrag     from './test_frag.glsl?raw';
 

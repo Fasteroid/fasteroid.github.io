@@ -1,8 +1,8 @@
 /** Defined on a per-page basis */
 export interface PartialPageData {
     title:	    string;
-    longTitle?: string;
-    thumbnail?: string;
+    longTitle?: string | undefined;
+    thumbnail?: string | undefined;
 }
 
 /** Has everything */
@@ -22,3 +22,11 @@ export function defineData( loadParent: () => FullPageData, data: PartialPageDat
         return childData
     }
 }
+
+declare global {
+	namespace App {
+		interface PageData extends FullPageData {}
+	}
+}
+
+export {};

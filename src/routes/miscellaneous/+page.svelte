@@ -1,5 +1,5 @@
 <script>
-    import { base } from "$app/paths";
+    import { base } from "#common/migration"; 
     import ProjectShelf from "../../components/project-shelf/ProjectShelf.svelte";
     import BackgroundTitle from "../../components/titlebar/BackgroundTitle.svelte";
 </script>

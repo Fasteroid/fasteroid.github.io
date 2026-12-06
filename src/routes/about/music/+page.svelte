@@ -1,5 +1,5 @@
 <script lang="ts">
-    import { base } from "$app/paths";
+    import { base } from "#common/migration"; 
     import { FAVORITES_SIZE_MUL, LIKES_SIZE_MUL, RELICS_SIZE_MUL } from "../../../components/soundcloudgraph/constants";
     import SoundcloudGraph from "../../../components/soundcloudgraph/SoundcloudGraph.svelte";
 

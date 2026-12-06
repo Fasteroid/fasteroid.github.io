@@ -1,8 +1,8 @@
 
 import * as fs from 'fs'
 import * as path from 'path'
-import { TreeNode } from '../lib/treelib';
-import type { FullPageData } from '../lib/pagedata';
+import { TreeNode } from '../common/treelib';
+import type { FullPageData } from '../common/pagedata';
 
 type PageOptions = { load: (() => FullPageData) }
 type TreeFileHandler = (file: fs.Dirent, node: TreeNode) => Promise<void>
@@ -53,6 +53,6 @@ async function buildPageTree(node: TreeNode = new TreeNode("","")){
 let start = performance.now()
 const tree = await buildPageTree( new TreeNode("/routes","") );
 const output = JSON.stringify(tree,undefined,4)
-fs.writeFileSync("./src/lib/json/pagetree.json", output)
+fs.writeFileSync("./src/common/json/pagetree.json", output)
 
 console.log(`  treebuilder.ts: Created pagetree.json in ${Math.floor(performance.now() - start)} ms`)
