@@ -1,16 +1,16 @@
 <script lang="ts">
-    import { base } from "$app/paths";
+ 
     import ExpressionBox from "../../../components/expressionbox/ExpressionBox.svelte";
     import BackgroundTitle from "../../../components/titlebar/BackgroundTitle.svelte";
 </script>
 
 <div class="margins">
     <section>
-        <BackgroundTitle background='{base}/assets/expression2/platecutter/banner.jpg'>
+        <BackgroundTitle background='/assets/expression2/platecutter/banner.jpg'>
             Plastic Plate Fabricator
         </BackgroundTitle>
         <section class="extra-space" style="min-height: 306pt; margin: 15px;">
-            <img src="{base}/assets/expression2/platecutter/usage.jpg" style="float:left; max-height: 306pt; margin-left: 0px;" alt="A player preparing to split a 1x2 plate into two 1x1 plates">
+            <img src="/assets/expression2/platecutter/usage.jpg" style="float:left; max-height: 306pt; margin-left: 0px;" alt="A player preparing to split a 1x2 plate into two 1x1 plates">
             Garry's Mod is a sandbox game.  For many, this means building things is a core principle.  To assist with this,
             around 2008, in Gmod 13, many new Gmod-exclusive props were added to the base game.  This included a large set of
             tiled cubes and plates which could be used to quickly and precisely construct houses, vehicles, etc.<br>

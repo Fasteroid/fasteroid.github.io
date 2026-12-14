@@ -1,4 +1,3 @@
-@use "vars/base.scss" as base;
 @use 'sass:color';
 
 $js-color: #706425;
@@ -10,91 +9,91 @@ $css-color: #27314d;
 }
 
 .redstone > .front {
-    background-image: url(base.$base + '/assets/skilltree/redstone.svg');
+    background-image: url('/assets/skilltree/redstone.svg');
 }
 .redstone > div {
     background-color: #5f2b2b;
 }
 
 .mindstorms > .front {
-    background-image: url(base.$base + '/assets/skilltree/mindstorms.svg');
+    background-image: url('/assets/skilltree/mindstorms.svg');
 }
 .mindstorms > div {
     background-color: #4b4b4b;
 }
 
 .expression2 > .front {
-    background-image: url(base.$base + '/assets/skilltree/expression2.svg');
+    background-image: url('/assets/skilltree/expression2.svg');
 }
 .expression2 > div {
     background-color: #1f1f1f;
 }
 
 .lua > .front {
-    background-image: url(base.$base + '/assets/skilltree/lua.svg');
+    background-image: url('/assets/skilltree/lua.svg');
 }
 .lua > div {
     background-color: #161d50;
 }
 
 .code > .front {
-    background-image: url(base.$base + '/assets/skilltree/codeorg.svg');
+    background-image: url('/assets/skilltree/codeorg.svg');
 }
 .code > div {
     background-color: #386c6d;
 }
 
 .js > .front {
-    background-image: url(base.$base + '/assets/skilltree/js.svg');
+    background-image: url('/assets/skilltree/js.svg');
 }
 .js > div {
     background-color: $js-color; // color.scale($js-color, $saturation: -30%, $lightness: -50%);
 }
 
 .nodejs > .front {
-    background-image: url(base.$base + '/assets/skilltree/nodejs.svg');
+    background-image: url('/assets/skilltree/nodejs.svg');
 }
 .nodejs > div {
     background-color: #244225;
 }
 
 .html > .front {
-    background-image: url(base.$base + '/assets/skilltree/html.svg');
+    background-image: url('/assets/skilltree/html.svg');
 }
 .html > div {
     background-color: $html-color; //color.scale($html-color, $saturation: -30%, $lightness: -50%);
 }
 
 .css > .front {
-    background-image: url(base.$base + '/assets/skilltree/css.svg');
+    background-image: url('/assets/skilltree/css.svg');
 }
 .css > div {
     background-color: $css-color; //color.scale($css-color, $saturation: -30%, $lightness: -50%);
 }
 
 .electron > .front {
-    background-image: url(base.$base + '/assets/skilltree/electron.svg');
+    background-image: url('/assets/skilltree/electron.svg');
 }
 .electron > div {
     background-color: #353d4b;
 }
 
 .java > .front {
-    background-image: url(base.$base + '/assets/skilltree/java.svg');
+    background-image: url('/assets/skilltree/java.svg');
 }
 .java > div {
     background-color: #572629;
 }
 
 .c > .front {
-    background-image: url(base.$base + '/assets/skilltree/c.svg');
+    background-image: url('/assets/skilltree/c.svg');
 }
 .c > div {
     background-color: #263652;
 }
 
 .arduino > .front {
-    background-image: url(base.$base + '/assets/skilltree/arduino.svg');
+    background-image: url('/assets/skilltree/arduino.svg');
 }
 .arduino > div {
     background-color: #34696d;
@@ -115,7 +114,7 @@ $css-color: #27314d;
 }
 
 .gimp > .front {
-    background-image: url(base.$base + '/assets/skilltree/gimp.svg');
+    background-image: url('/assets/skilltree/gimp.svg');
 }
 .gimp > div {
     background-color: #496177;
@@ -136,63 +135,63 @@ $css-color: #27314d;
 }
 
 .audacity > .front {
-    background-image: url(base.$base + '/assets/skilltree/audacity.svg');
+    background-image: url('/assets/skilltree/audacity.svg');
 }
 .audacity > div {
     background-color: #635424;
 }
 
 .drums > .front {
-    background-image: url(base.$base + '/assets/skilltree/sticks.svg');
+    background-image: url('/assets/skilltree/sticks.svg');
 }
 .drums > div {
     background-color: #55462f;
 }
 
 .lego > .front {
-    background-image: url(base.$base + '/assets/skilltree/technic.svg');
+    background-image: url('/assets/skilltree/technic.svg');
 }
 .lego > div {
     background-color: #797979;
 }
 
 .autodesk > .front {
-    background-image: url(base.$base + '/assets/skilltree/123d.svg');
+    background-image: url('/assets/skilltree/123d.svg');
 }
 .autodesk > div {
     background-color: #2b5e68;
 }
 
 .knex > .front {
-    background-image: url(base.$base + '/assets/skilltree/knex.svg');
+    background-image: url('/assets/skilltree/knex.svg');
 }
 .knex > div {
     background-color: #3b5040;
 }
 
 .woodworking > .front {
-    background-image: url(base.$base + '/assets/skilltree/woodworking.svg');
+    background-image: url('/assets/skilltree/woodworking.svg');
 }
 .woodworking > div {
     background-color: #695431;
 }
 
 .printing > .front {
-    background-image: url(base.$base + '/assets/skilltree/printing.svg');
+    background-image: url('/assets/skilltree/printing.svg');
 }
 .printing > div {
     background-color: #724a33;
 }
 
 .blender > .front {
-    background-image: url(base.$base + '/assets/skilltree/blender.svg');
+    background-image: url('/assets/skilltree/blender.svg');
 }
 .blender > div {
     background-color: #5c3821;
 }
 
 .sketchup > .front {
-    background-image: url(base.$base + '/assets/skilltree/sketchup.svg');
+    background-image: url('/assets/skilltree/sketchup.svg');
 }
 .sketchup > div {
     background-color: #684040;
@@ -200,35 +199,35 @@ $css-color: #27314d;
 
 .bootstrap > .front {
     background-size: 80%;
-    background-image: url(base.$base + '/assets/skilltree/bootstrap.svg');
+    background-image: url('/assets/skilltree/bootstrap.svg');
 }
 .bootstrap > div {
     background-color: #34274b;
 }
 
 .regex > .front {
-    background-image: url(base.$base + '/assets/skilltree/regex.svg');
+    background-image: url('/assets/skilltree/regex.svg');
 }
 .regex > div {
     background-color: #333333;
 }
 
 .ubuntu > .front {
-    background-image: url(base.$base + '/assets/skilltree/ubuntu.svg');
+    background-image: url('/assets/skilltree/ubuntu.svg');
 }
 .ubuntu > div {
     background-color: #2e1425;
 }
 
 .bash > .front {
-    background-image: url(base.$base + '/assets/skilltree/bash.svg');
+    background-image: url('/assets/skilltree/bash.svg');
 }
 .bash > div {
     background-color: #214220;
 }
 
 .desmos > .front {
-    background-image: url(base.$base + '/assets/skilltree/desmos.svg');
+    background-image: url('/assets/skilltree/desmos.svg');
     background-size: 77%;
 }
 .desmos > div {
@@ -236,25 +235,25 @@ $css-color: #27314d;
 }
 .desmos > .back {
     /* Bernard. */
-    background-image: url(base.$base + '/assets/skilltree/desmos-easteregg.svg');
+    background-image: url('/assets/skilltree/desmos-easteregg.svg');
 }
 
 .calculus > .front {
-    background-image: url(base.$base + '/assets/skilltree/calculus.svg');
+    background-image: url('/assets/skilltree/calculus.svg');
 }
 .calculus > div {
     background-color: #2b3c42;
 }
 
 .ts > .front {
-    background-image: url(base.$base + '/assets/skilltree/ts.svg');
+    background-image: url('/assets/skilltree/ts.svg');
 }
 .ts > div {
     background-color: #1f5579;
 }
 
 .webgl > .front {
-    background-image: url(base.$base + '/assets/skilltree/webgl.svg');
+    background-image: url('/assets/skilltree/webgl.svg');
     background-size: 77%;
 }
 .webgl > div {
@@ -269,49 +268,49 @@ $css-color: #27314d;
 }
 
 .angular > .front {
-    background-image: url(base.$base + '/assets/skilltree/angular.svg');
+    background-image: url('/assets/skilltree/angular.svg');
 }
 .angular > div {
     background-color: #3d0f22;
 }
 
 .angular-mat > .front {
-    background-image: url(base.$base + '/assets/skilltree/angular-mat.svg');
+    background-image: url('/assets/skilltree/angular-mat.svg');
 }
 .angular-mat > div {
     background-color: #53340d;
 }
 
 .sass > .front {
-    background-image: url(base.$base + '/assets/skilltree/sass.svg');
+    background-image: url('/assets/skilltree/sass.svg');
 }
 .sass > div {
     background-color: #611c36;
 }
 
 .svelte > .front {
-    background-image: url(base.$base + '/assets/skilltree/svelte.svg');
+    background-image: url('/assets/skilltree/svelte.svg');
 }
 .svelte > div {
     background-color: #5f210b;
 }
 
 .mariadb > .front {
-    background-image: url(base.$base + '/assets/skilltree/mariadb.svg');
+    background-image: url('/assets/skilltree/mariadb.svg');
 }
 .mariadb > div {
     background-color: #664f36;
 }
 
 .csharp > .front {
-    background-image: url(base.$base + '/assets/skilltree/csharp.svg');
+    background-image: url('/assets/skilltree/csharp.svg');
 }
 .csharp > div {
     background-color: #2f2146;
 }
 
 .mssql > .front {
-    background-image: url(base.$base + '/assets/skilltree/mssql.svg');
+    background-image: url('/assets/skilltree/mssql.svg');
 }
 .mssql > div {
     background-color: #501e1c;
@@ -346,14 +345,14 @@ $css-color: #27314d;
 }
 
 .npm > .front {
-    background-image: url(base.$base + '/assets/skilltree/npm.svg');
+    background-image: url('/assets/skilltree/npm.svg');
 }
 .npm > div {
     background-color: #572020;
 }
 
 .rxjs > .front {
-    background-image: url(base.$base + '/assets/skilltree/rxjs.svg');
+    background-image: url('/assets/skilltree/rxjs.svg');
 }
 .rxjs > div {
     background-color: #2b0e2c;

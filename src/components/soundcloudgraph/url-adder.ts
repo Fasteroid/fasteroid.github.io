@@ -1,4 +1,4 @@
-import { replaceOutsideHTMLTags } from "$lib/utils";
+import { replaceOutsideHTMLTags } from "#common/utils";
 
 
 const URL_REGEX = /(^|\s)(https?:\/\/)([^\s]+)/g; // (<ensure space before it>)(<protocol>)(<url to actually show>)

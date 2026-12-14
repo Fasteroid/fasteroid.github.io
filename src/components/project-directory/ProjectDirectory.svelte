@@ -4,21 +4,13 @@
 
 <script lang="ts">
 
-    import { page } from "$app/stores";
-    import { base } from "$app/paths";
-    import { pagetree } from "$lib/pagetree";
+    import { page } from "$app/state";
+ 
     import BackgroundTitle from "../titlebar/BackgroundTitle.svelte";
-    import type { FullPageData } from "$lib/pagedata";
-  import ProjectShelf from "../project-shelf/ProjectShelf.svelte";
+    import ProjectShelf from "../project-shelf/ProjectShelf.svelte";
 
     /** The directory to look for projects in */
     export let directory: string;
-    
-    $: pageData = $page.data as FullPageData; // needed for type safety
-    
-    function sanitizeThumbnail(thumb: string | undefined): string {
-        return `assets/${thumb ? `${directory}/${thumb}` : "placeholder.png"}`
-    }
 </script>
 
 <style lang="scss">
@@ -27,8 +19,8 @@
 
 <div class="margins">
     <section>
-        <BackgroundTitle background='{base}/assets/{directory}/banner.jpg'>
-            {(pageData.longTitle ?? pageData.title) + " Adventures"}
+        <BackgroundTitle background='/assets/{directory}/banner.jpg'>
+            {(page.data.longTitle ?? page.data.title) + " Adventures"}
         </BackgroundTitle>
         <ProjectShelf directory={directory}>
             <slot/>

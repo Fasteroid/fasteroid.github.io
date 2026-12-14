@@ -1,11 +1,10 @@
 <script lang="ts">
-    import { page } from '$app/stores';
-    import { base } from "$app/paths";
-    import { pagetree } from '$lib/pagetree';
-    import pagelinks from '$lib/json/pagelinks.json'
-    import { TreeNode } from '$lib/treelib';
+    import { page } from '$app/state';
+ 
+    import pagelinks from '#common/json/pagelinks.json';
+    import { pagetree } from '#common/pagetree.ts';
         
-    $: currentPage = $page.url.pathname;
+    let currentPage = `$${page.url.pathname}`;
 
     // this second arg might look stupid, but it's required for reactivity
     function isActive(page: string, currentPage: string): boolean {
@@ -35,7 +34,7 @@
             <div class="tray real-entries">
                 {#each pagelinks as link}
                     <a href="{link.url}" class="icons">
-                        <img src="{base}/{link.icon}" alt="{link.title}">
+                        <img src="/{link.icon}" alt="{link.title}">
                         <span>{link.title}</span>
                     </a>
                 {/each}
@@ -43,7 +42,7 @@
             <div class="tray width-enforcers icons">
                 {#each pagelinks as dummy}
                     <a href="{dummy.url}" class="icons">
-                        <img src="{base}/{dummy.icon}" alt="{dummy.title}">
+                        <img src="/{dummy.icon}" alt="{dummy.title}">
                         <span>{dummy.title}</span>
                     </a>
                 {/each}

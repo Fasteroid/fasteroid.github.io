@@ -9,15 +9,13 @@ interface TreeNodeData {
 
 export class TreeNode implements TreeNodeData {
 
-    static webBase: string = "";
-
     children?:  {[key: string]: TreeNode}
     path:       string;
     key:        string;
     pageData!:  FullPageData;
 
     public get webPath(): string {
-        return TreeNode.webBase + this.path.replace("/routes","");
+        return this.path.replace("/routes","");
     }
 
     constructor(path: string, key: string){
@@ -57,10 +55,6 @@ export class TreeNode implements TreeNodeData {
             }
         }
         return obj
-    }
-
-    static setWebBase(base: string){
-        TreeNode.webBase = base
     }
 
 }

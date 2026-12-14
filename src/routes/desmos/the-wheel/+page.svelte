@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { base } from "$app/paths";
+  ; 
 </script>
 
 <div class="margins">
@@ -14,7 +14,7 @@
         <section class="extra-space">
             <img 
                 style="float:right; height: 30%"
-                src="{base}/assets/desmos/wheelirl.jpeg"
+                src="/assets/desmos/wheelirl.jpeg"
                 alt="wtf"
             />
             This stupidity has been living rent-free in my head since I first sketched it in my Calculus 1 notebook over 5 years ago.<br>

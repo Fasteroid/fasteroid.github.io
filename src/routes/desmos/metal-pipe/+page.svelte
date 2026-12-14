@@ -1,6 +1,6 @@
 <script lang="ts">
-    import { browser } from '$app/environment';
-    import { base } from "$app/paths";
+    import { browser } from '$app/env';
+ 
     if( browser ){
         setTimeout(() => {
             let clickbait = document.getElementById("clickbait_arrow")!;
@@ -21,7 +21,7 @@
         </hgroup>
         <section class="extra-space">
             <div class="clickbait" id="clickbait_arrow" hidden>
-                <img src="{base}/assets/desmos/pipe/stupid-arrow.svg" alt="">
+                <img src="/assets/desmos/pipe/stupid-arrow.svg" alt="">
                 <div>Click this</div>
             </div>
             <iframe src="https://www.desmos.com/3d/79558b3def" style="width: 100%; height: 50vh" frameborder=0 title="graph"></iframe>
@@ -31,7 +31,7 @@
             <div>
                 <div class="audio">
                     <div>Click to play</div>
-                    <audio controls src="{base}/assets/desmos/pipe/jixaw-metal-pipe-falling-sound.mp3"></audio>
+                    <audio controls src="/assets/desmos/pipe/jixaw-metal-pipe-falling-sound.mp3"></audio>
                     <div>WARNING: Loud</div>
                 </div>
                 According to <a href="https://knowyourmeme.com/memes/metal-pipe-falling-sound-effect">Know Your Meme</a>,

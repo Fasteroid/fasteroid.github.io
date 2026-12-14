@@ -1,14 +1,14 @@
 <script lang="ts">
     
-    import { browser } from '$app/environment';
-    import { base } from "$app/paths";
+    import { browser } from '$app/env';
+ 
 
     let IMAGE_ALT_TEXT = "Some props in a box";
     
     if( browser ){
 
         async function loadSvgSource() {
-            const svg = await fetch(`${base}/assets/miscellaneous/imagemangling/wrongformat.svg`).then( resp => resp.text() )
+            const svg = await fetch(`/assets/miscellaneous/imagemangling/wrongformat.svg`).then( resp => resp.text() )
 
             document.getElementById("svg_source")!.innerText = svg;
         }
@@ -52,7 +52,7 @@
         </div>
         <div class="container">
             <div class="css-filters example">
-                <img src="{base}/assets/miscellaneous/imagemangling/css-filters.png" alt="{IMAGE_ALT_TEXT}">
+                <img src="/assets/miscellaneous/imagemangling/css-filters.png" alt="{IMAGE_ALT_TEXT}">
                 <div>
                     <div>An inverted image, which appears normal due to some CSS filters.</div>
                     <p>
@@ -64,7 +64,7 @@
             <div class="quandrants example">
                 <div id="quadrants">
                     {#each [1,2,3,4] as idx}
-                        <img src="{base}/assets/miscellaneous/imagemangling/quadrants/{idx}.png" alt="{IMAGE_ALT_TEXT}">
+                        <img src="/assets/miscellaneous/imagemangling/quadrants/{idx}.png" alt="{IMAGE_ALT_TEXT}">
                     {/each}
                 </div>
                 <div>
@@ -79,7 +79,7 @@
             <div class="wrong-format example">
                 <div class="grid-stack">
                     <div id="svg_source">yeet</div>
-                    <img src="{base}/assets/miscellaneous/imagemangling/wrongformat.svg" alt="{IMAGE_ALT_TEXT}">
+                    <img src="/assets/miscellaneous/imagemangling/wrongformat.svg" alt="{IMAGE_ALT_TEXT}">
                 </div>
                 <div>
                     <div>A normal image, but embedded in an SVG as Base64.</div>

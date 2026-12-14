@@ -1,6 +1,6 @@
 // this is used because I don't need the full hydration capabilities of svelte; they just slow my site down.
 
-import { browser } from "$app/environment";
+import { browser } from "$app/env";
 
 const INIT_STATE: number = 0
 

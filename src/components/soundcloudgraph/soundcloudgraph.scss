@@ -1,4 +1,3 @@
-@use "vars/base.scss" as base;
 @use "vars/globals.scss" as globals;
 @use "../graph/graph.scss" as graph;
 
@@ -15,7 +14,7 @@
 .grid {
     padding: 0px;
     height: 70vh;
-    background-image: url(base.$base + "/assets/grid.png");
+    background-image: url("/assets/grid.png");
 
     overflow: hidden;   
     outline: none;

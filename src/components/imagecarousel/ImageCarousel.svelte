@@ -1,9 +1,9 @@
 
 <script lang="ts">
     
-    import { browser } from '$app/environment';
+    import { browser } from '$app/env';
 
-    import { UniqueIDs, assertExists, assertQueryExists } from '$lib/uniqueid';
+    import { UniqueIDs, assertExists, assertQueryExists } from '#common/uniqueid';
     import type { CarouselImagePicker, CarouselImageData, AutoscrollProperties } from './carousel-common';
 
     import CarouselCaption from './carouselcaption/CarouselCaption.svelte';

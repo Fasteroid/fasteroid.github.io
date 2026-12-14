@@ -1,17 +1,17 @@
 <script lang="ts">
-    import { base } from "$app/paths";
+ 
     import ExpressionBox from "../../../components/expressionbox/ExpressionBox.svelte";
     import BackgroundTitle from "../../../components/titlebar/BackgroundTitle.svelte";
 </script>
 
 <div class="margins">
     <section>
-        <BackgroundTitle background='{base}/assets/expression2/physgun/banner.jpg'>
+        <BackgroundTitle background='/assets/expression2/physgun/banner.jpg'>
             Physically Accurate (F=MA) Physics Gun
         </BackgroundTitle>
         <section style="min-height: 306pt; margin: 15px;">
             <img 
-                src="{base}/assets/expression2/physgun/physgun-1.jpg" 
+                src="/assets/expression2/physgun/physgun-1.jpg" 
                 style="float:right; max-height: 306pt; margin-right: 0px;"
                 alt="The Physics Gun Beam supporting a player's weight."
             >

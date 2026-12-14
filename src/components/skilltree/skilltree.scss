@@ -1,4 +1,3 @@
-@use "vars/base.scss" as base;
 @use "../graph/graph.scss" as graph;
 
 :root {
@@ -8,7 +7,7 @@
 .grid {
     padding: 0px;
     height: calc( var(--node-size) * 28 + 0.7in );
-    background-image: url(base.$base + "/assets/grid.png");
+    background-image: url("/assets/grid.png");
 }
 
 .lines-container {

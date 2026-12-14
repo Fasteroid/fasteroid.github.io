@@ -1,5 +1,5 @@
 <script lang="ts">
-    import { base } from "$app/paths";
+ 
     const nature_pics = [
         ["basalt", "Basalt columns at Giant's Causeway"],
         ["bubbles", "The inside of your 5-year-old's glass of milk"],
@@ -39,7 +39,7 @@
             <div class="quadruple collapsing shelf">
                 {#each nature_pics as data}
                     <img
-                        src="{base}/assets/desmos/voronoi/{data[0]}.png"
+                        src="/assets/desmos/voronoi/{data[0]}.png"
                         alt="{data[1]}"
                         title="{data[1]}"
                     />
@@ -62,7 +62,7 @@
                         {#each hollow_pics as data}
                             <a href="{data[1]}">
                                 <img
-                                    src="{base}/assets/desmos/voronoi/{data[0]}.png"
+                                    src="/assets/desmos/voronoi/{data[0]}.png"
                                     alt="{data[0]}"
                                 />
                             </a>
@@ -81,7 +81,7 @@
                         {#each solid_pics as data}
                             <a href="{data[1]}">
                                 <img
-                                    src="{base}/assets/desmos/voronoi/{data[0]}.png"
+                                    src="/assets/desmos/voronoi/{data[0]}.png"
                                     alt="{data[0]}"
                                 />
                             </a>

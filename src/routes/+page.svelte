@@ -5,7 +5,7 @@
 <!-- TODO: implement a shell here where you can do stuff like `ls`, `cd`, etc. -->
 
 <script lang="ts">
-  import { browser } from "$app/environment";
+  import { browser } from "$app/env";
 
     if( browser ){
         const countdown = document.getElementById("countdown")!

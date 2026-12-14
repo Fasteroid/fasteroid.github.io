@@ -6,9 +6,9 @@
 </svelte:head>
 
 <script lang="ts">
-    import { browser }                     from "$app/environment";
-    import type { SoundcloudGraphDataset } from "$lib/soundcloud/types_native";
-    import { loadDynamicJSON } from "$lib/utils";
+    import { browser }                     from "$app/env";
+    import type { SoundcloudGraphDataset } from "#common/soundcloud/types_native";
+    import { loadDynamicJSON } from "#common/utils";
 
     if( browser ) {
 
@@ -19,7 +19,7 @@
 
             console.log(SoundcloudGraphManager)
 
-            window.manager = new SoundcloudGraphManager(
+            new SoundcloudGraphManager(
                 document.getElementById("template-node")!,
                 document.querySelector(".node-container")!,
                 document.querySelector(".lines-container")!,
@@ -31,7 +31,7 @@
 </script>
 
 <section class="grid-stack grid">
-    <canvas class="lines-container"/>   
+    <canvas class="lines-container"></canvas>
     <div class="node-container" id="panzoom">
         
         <!-- template cell -->
@@ -67,7 +67,7 @@
             src=""
             title="embed"
             hidden
-        >
+        ></iframe>
 
         <!-- <div style="display: flex; align-items: center; justify-content: center; pointer-events: none; position: absolute;">x</div> -->
 

@@ -1,5 +1,5 @@
 <script lang="ts">
-    import { base } from "$app/paths";
+ 
     import ExpressionBox from "../../../components/expressionbox/ExpressionBox.svelte";
     import BackgroundTitle from "../../../components/titlebar/BackgroundTitle.svelte";
 </script>
@@ -10,7 +10,7 @@
 
 <div class="margins">
     <section>
-        <BackgroundTitle background='{base}/assets/expression2/hampter/banner.jpg'>
+        <BackgroundTitle background='/assets/expression2/hampter/banner.jpg'>
             Hammond's "Wrecking Ball" from Overwatch
         </BackgroundTitle>
         <div class="dualcontent">

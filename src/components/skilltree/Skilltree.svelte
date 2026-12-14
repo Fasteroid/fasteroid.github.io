@@ -6,9 +6,9 @@
 </svelte:head>
 
 <script lang="ts">
-    import { browser } from "$app/environment";
+    import { browser } from "$app/env";
     import type { SkillTreeDataSet } from "./interfaces";
-    import nodeDataset from "$lib/json/graph_skilltree.json"
+    import nodeDataset from "#common/json/graph_skilltree.json"
 
     if( browser ) {
 
@@ -17,7 +17,7 @@
 
             console.log(SkillTreeManager2)
 
-            window.manager = new SkillTreeManager2(
+            new SkillTreeManager2(
                 document.getElementById("template-node")!,
                 document.querySelector(".node-container")!,
                 document.querySelector(".lines-container")!,
@@ -29,7 +29,7 @@
 </script>
 
 <section class="grid-stack grid">
-    <canvas class="lines-container"/>   
+    <canvas class="lines-container"></canvas>
     <div class="node-container" id="panzoom">
         
         <!-- template cell -->

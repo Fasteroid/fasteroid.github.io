@@ -1,11 +1,11 @@
 import * as fs from 'fs';
-import { cacheWrap, groupBy } from "../../lib/utils";
+import { cacheWrap, groupBy } from "../../common/utils";
 import { getFollowings, getPlaylistTracks } from "./scripts/api";
 import { FASTEROID_ID } from "./scripts/constants";
 import { getLikedTracks } from "./scripts/getLikedTracks";
 import { getPopularFollowingTracks } from "./scripts/getPopularFollowingTracks";
-import type { ScuffedCloudAPI } from "../../lib/soundcloud/types_external";
-import type { SoundcloudEdgeData, SoundcloudGraphDataset, SoundcloudNodeData } from "../../lib/soundcloud/types_native";
+import type { ScuffedCloudAPI } from "../../common/soundcloud/types_external";
+import type { SoundcloudEdgeData, SoundcloudGraphDataset, SoundcloudNodeData } from "../../common/soundcloud/types_native";
 import { AutoMap } from "./scripts/automap";
 
 const getCachedPopularity  = cacheWrap<SoundcloudNodeTrack, number>( getPopularity )

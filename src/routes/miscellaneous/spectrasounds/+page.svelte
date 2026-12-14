@@ -1,13 +1,13 @@
 <script lang="ts">
     
-    import { browser } from '$app/environment';
-    import { base } from "$app/paths";
-    import { assertExists, UniqueIDs } from "$lib/uniqueid";
+    import { browser } from '$app/env';
+ 
+    import { assertExists, UniqueIDs } from "#common/uniqueid";
     import { load, MAX_AUDIBLE_FQ } from './synths';
 
-    import i_ptable from '$lib/atomicspectra/elements.json'
-    import type { PTable } from '$lib/atomicspectra/types/native';
-    import { WebGLUtils } from '$lib/webgl/utils';
+    import i_ptable from '#common/atomicspectra/elements.json'
+    import type { PTable } from '#common/atomicspectra/types/native';
+    import { WebGLUtils } from '#common/webgl/utils';
 
     import testFrag     from './test_frag.glsl?raw';
 
@@ -36,7 +36,7 @@
         analyzer.maxDecibels = 100;
         analyzer.minDecibels = -20;
         
-        const sigma_easter_egg   = new Audio(`${base}/assets/miscellaneous/spectrasounds/what_is_that_melody.mp3`);
+        const sigma_easter_egg   = new Audio(`$/assets/miscellaneous/spectrasounds/what_is_that_melody.mp3`);
         let   easter_egg_timeout = 0;
         let   easter_egg_played  = false;
 
@@ -144,7 +144,7 @@
         gl.bindTexture(gl.TEXTURE_2D, fft_tex);
 
         const img = new Image();
-        img.src = `${base}/assets/miscellaneous/spectrasounds/380_780_0.15_1.5.png`;
+        img.src = `$/assets/miscellaneous/spectrasounds/380_780_0.15_1.5.png`;
         img.onload = () => {
 
             gl.uniform1i(spectraUniform, 1);

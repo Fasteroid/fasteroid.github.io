@@ -1,7 +1,7 @@
 <script lang="ts">
     
-    import { browser } from '$app/environment';
-    import { base } from "$app/paths";
+    import { browser } from '$app/env';
+ 
     
     if( browser ){
 
@@ -11,7 +11,7 @@
         const nextQueryValue = !location.search ? 1 : Number(location.search.split("?").pop()) + 1;
 
 
-        iframeEl.src = `${base}?${nextQueryValue}#wtf`;
+        iframeEl.src = `$?${nextQueryValue}#wtf`;
 
     }
 

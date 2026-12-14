@@ -2,9 +2,7 @@
 import * as fs from 'fs'
 import { TreeNode } from './treelib';
 import type { FullPageData } from './pagedata';
-import { base } from "$app/paths";
-
-TreeNode.setWebBase(base)
+import config from "../../vite.config"
 
 type PageOptions = { load: (() => FullPageData) }
 type TreeFileHandler = (file: fs.Dirent, node: TreeNode) => Promise<void>
@@ -56,6 +54,6 @@ async function buildPageTree(node: TreeNode = new TreeNode("","")){
 let start = performance.now()
 export const pagetree = await buildPageTree( new TreeNode("/routes","") );
 const output = JSON.stringify(pagetree,undefined,4)
-fs.writeFileSync("./src/lib/pagetree.json", output)
+fs.writeFileSync("./src/common/pagetree.json", output)
 
 console.log(`  treebuilder.ts: Created pagetree.json in ${Math.floor(performance.now() - start)} ms`)

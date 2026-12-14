@@ -1,12 +1,12 @@
 <script lang="ts">
-    import { base } from "$app/paths";
+ 
     import ExpressionBox from "../../../components/expressionbox/ExpressionBox.svelte";
     import BackgroundTitle from "../../../components/titlebar/BackgroundTitle.svelte";
 </script>
 
 <div class="margins">
     <section>
-        <BackgroundTitle background='{base}/assets/expression2/vrholodesigner/banner.jpg'>
+        <BackgroundTitle background='/assets/expression2/vrholodesigner/banner.jpg'>
             VR Hologram Structure Designer
         </BackgroundTitle>
         <section class="extra-space" style="min-height: 306pt">
